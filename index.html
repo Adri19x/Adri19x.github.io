@@ -106,8 +106,8 @@ section{padding-block:64px;scroll-margin-top:56px}
 .gallery figure{margin:0 0 20px;display:flex;flex-direction:column;gap:8px;break-inside:avoid;min-width:0}
 .gallery .ph-box{border-radius:6px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
 .gallery .ph-box img{width:100%;height:auto;display:block}
-.gallery figcaption{display:flex;flex-direction:column;gap:2px;font-size:.85rem;color:var(--muted)}
-.gallery figcaption b{color:var(--ink);font-weight:600;font-size:.92rem}
+.gallery figcaption,.sport-photos figcaption{display:flex;flex-direction:column;gap:2px;font-size:.85rem;color:var(--muted)}
+.gallery figcaption b,.sport-photos figcaption b{color:var(--ink);font-weight:600;font-size:.92rem}
 @media (max-width:860px){.gallery{columns:2}}
 @media (max-width:480px){.gallery{columns:1}}
 
@@ -141,6 +141,11 @@ section{padding-block:64px;scroll-margin-top:56px}
 /* Sport band */
 .sport{background:var(--surface);border-block:1px solid var(--line)}
 .sport .inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:start}
+.sport-photos{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sport-photos figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.sport-photos .ph-box{aspect-ratio:3/2;border-radius:6px;overflow:hidden;border:1px solid var(--line);background:var(--bg)}
+.sport-photos img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:860px){.sport-photos{grid-template-columns:1fr}}
 .sport ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
 
 /* Contact */
@@ -368,14 +373,15 @@ footer .inner{padding-block:18px;display:flex;justify-content:space-between;flex
         </div>
       </article>
       <article class="card">
-        <div class="media"><span class="todo">impression-3d.jpg (ta photo)</span></div>
+        <div class="media duo"><img src="impression-3d-1.jpg" width="640" height="360" alt="Vase décoratif rose en cours d'impression 3D" loading="lazy"><img src="impression-3d-2.jpg" width="640" height="360" alt="Pièce noire imprimée avec ses supports, encore sur le plateau" loading="lazy"></div>
         <div class="body">
-          <span class="eyebrow"><span class="fr">Projet personnel</span><span class="en">Personal project</span></span>
-          <h3><span class="fr">De la CAO à la pièce imprimée</span><span class="en">From CAD to printed part</span></h3>
-          <p class="fr">Conception et impression 3D de pièces sur mon temps personnel, pour appliquer concrètement la modélisation : penser la pièce pour qu'elle soit imprimable, choisir l'orientation et les réglages, puis ajuster le modèle après les essais.</p>
-          <p class="en">Designing and 3D printing parts in my own time to put CAD modelling into practice: designing for printability, choosing orientation and print settings, then refining the model after test prints.</p>
-          <p><span class="todo">Nom de la pièce présentée sur la photo · à quoi elle sert</span></p>
-          <ol class="steps"><li><span class="fr">Modélisation 3D</span><span class="en">3D modelling</span></li><li><span class="fr">Préparation de l'impression</span><span class="en">Print preparation</span></li><li><span class="fr">Impression FDM et ajustements</span><span class="en">FDM printing and iteration</span></li></ol>
+          <span class="eyebrow"><span class="fr">Projet personnel · en cours</span><span class="en">Personal project · ongoing</span></span>
+          <h3><span class="fr">Découverte de l'impression 3D</span><span class="en">Getting into 3D printing</span></h3>
+          <p class="fr">Une compétence que je découvre sur mon temps personnel. Je commence par imprimer des objets de décoration pour maîtriser la machine : préparation du fichier, orientation, supports et réglages.</p>
+          <p class="en">A skill I am discovering in my own time. I am starting with decorative objects to get to grips with the machine: file preparation, orientation, supports and print settings.</p>
+          <p class="fr">Objectif : concevoir des projets électroniques intégrant des pièces imprimées sur mesure (boîtiers, supports, fixations), en appliquant concrètement mes compétences de modélisation 3D.</p>
+          <p class="en">Goal: build electronics projects with custom 3D-printed parts (enclosures, brackets, mounts), putting my 3D modelling skills into practice.</p>
+          <ol class="steps"><li><span class="fr">Objets déco</span><span class="en">Decorative objects</span></li><li><span class="fr">Pièces conçues en CAO</span><span class="en">Own CAD parts</span></li><li><span class="fr">Projets électroniques</span><span class="en">Electronics projects</span></li></ol>
           <div class="tags"><span>SolidWorks</span><span class="fr">Impression 3D</span><span class="en">3D printing</span><span>FDM</span></div>
         </div>
       </article>
@@ -400,7 +406,7 @@ footer .inner{padding-block:18px;display:flex;justify-content:space-between;flex
         <div class="lvl" data-l="4">MoTeC i2 Pro · WinTAX</div>
         <div class="lvl" data-l="4">MATLAB / Simulink</div>
         <div class="lvl" data-l="3">Python</div>
-        <div class="lvl" data-l="3"><span class="fr">Code C embarqué (STM32)</span><span class="en">Embedded C (STM32)</span></div>
+        <div class="lvl" data-l="3">Excel</div>
       </div>
     </div>
   </div>
@@ -419,6 +425,20 @@ footer .inner{padding-block:18px;display:flex;justify-content:space-between;flex
         <li><span class="fr">Sélection pour les Olympic Hopes 2024 à Bratislava.</span><span class="en">Selected for the 2024 Olympic Hopes regatta in Bratislava.</span></li>
         <li><span class="fr">Encadrement de jeunes en compétition.</span><span class="en">Coaching young athletes in competition.</span></li>
       </ul>
+    </div>
+    <div class="sport-photos">
+      <figure>
+        <div class="ph-box"><img src="canoe-c1.jpg" width="1286" height="857" alt="Adrien en canoë monoplace (C1) en pleine course" loading="lazy"></div>
+        <figcaption><b><span class="fr">Canoë monoplace</span><span class="en">Single canoe (C1)</span></b><span class="fr">En course, en C1.</span><span class="en">Racing in C1.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="ph-box"><img src="canoe-essen.jpg" width="1600" height="1200" alt="Équipage sur la première marche du podium à la régate internationale d'Essen" loading="lazy" style="object-position:50% 45%"></div>
+        <figcaption><b><span class="fr">1<sup>re</sup> place en équipage</span><span class="en">1st place, crew boat</span></b><span class="fr">Régate internationale du Baldeneysee, Essen (Allemagne).</span><span class="en">International regatta on the Baldeneysee, Essen (Germany).</span></figcaption>
+      </figure>
+      <figure>
+        <div class="ph-box"><img src="canoe-france-2024.jpg" width="1600" height="1200" alt="Podium du Championnat de France 2024, Adrien médaillé de bronze à droite" loading="lazy" style="object-position:50% 40%"></div>
+        <figcaption><b><span class="fr">Championnat de France 2024</span><span class="en">2024 French Championships</span></b><span class="fr">Médaille de bronze (à droite).</span><span class="en">Bronze medal (on the right).</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
