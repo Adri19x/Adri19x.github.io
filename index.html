@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Adrien Very · Motorsport Engineering</title>
-<meta name="description" content="Portfolio d'Adrien Very, étudiant ingénieur ESTACA, à la recherche d'un stage assistant ingénieur en sport automobile (juin–août 2027).">
+<meta name="description" content="Portfolio d'Adrien Very, étudiant ingénieur ESTACA, à la recherche d'un stage assistant ingénieur en sport automobile (mi-mai à fin août 2027).">
 <link rel="canonical" href="https://adri19x.github.io/">
 <meta property="og:title" content="Adrien Very · Motorsport Engineering">
 <meta property="og:description" content="Étudiant ingénieur ESTACA, assistant ingénieur piste monoplace : AGS Formule 1, HyCE, projets et compétences.">
@@ -17,7 +17,7 @@
 /* Layout: navy pit-wall hero, then a light spec-sheet body — experience timeline, project cards, skills grid, contact */
 :root{
   --bg:#F3F5F8; --surface:#FFFFFF; --ink:#132033; --muted:#5B6879; --line:#D8DEE7;
-  --navy:#1E3553; --navy-ink:#EAF0F7; --navy-muted:#A9B8CB; --signal:#E8A317;
+  --navy:#00357A; --navy-ink:#F2F6FC; --navy-muted:#B9CBE6; --signal:#FF8A3D;
   --todo-bg:#FFF4D6; --todo-ink:#8A6200;
   --f-display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
   --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -26,7 +26,7 @@
 }
 @media (prefers-color-scheme:dark){:root{
   --bg:#0C121A; --surface:#141D28; --ink:#E4EAF1; --muted:#93A2B4; --line:#243243;
-  --navy:#16263B; --navy-ink:#EAF0F7; --navy-muted:#9FB0C5; --signal:#F2B53A;
+  --navy:#062A5E; --navy-ink:#EAF0F7; --navy-muted:#A9BEDD; --signal:#FF8A3D;
   --todo-bg:#3A2F10; --todo-ink:#F2C95A; color-scheme:dark}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -54,7 +54,7 @@ nav .inner{display:flex;align-items:center;justify-content:space-between;gap:16p
 
 /* Hero */
 .hero{background:var(--navy);color:var(--navy-ink);padding-block:56px 64px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:repeating-linear-gradient(90deg,var(--navy-ink) 0 22px,var(--navy) 22px 44px);opacity:.9}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:linear-gradient(var(--navy-ink) 0 2px,var(--signal) 2px 100%);opacity:.95}
 .hero .inner{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:center}
 .hero h1{font-size:clamp(3rem,8vw,5.6rem);text-transform:uppercase;letter-spacing:.01em}
 .hero h1 span{color:var(--navy-muted);font-weight:500}
@@ -195,8 +195,8 @@ footer .inner{padding-block:18px;display:flex;justify-content:space-between;flex
       <h1>Adrien <span>Very</span></h1>
       <p class="role"><span class="fr">Assistant ingénieur piste · Monoplace</span><span class="en">Trackside Engineering Assistant · Single-seaters</span></p>
       <p class="pitch">
-        <span class="fr">Exploitation de F1 historiques aux Dix Mille Tours du Castellet 2026 avec AGS Formule 1 et 15 journées de roulage en F4 et en prototype. Ancien athlète de haut niveau en canoë-kayak, je cherche un stage d'assistant ingénieur piste de juin à août 2027.</span>
-        <span class="en">Ran historic F1 cars at the 2026 Dix Mille Tours du Castellet with AGS Formula 1, plus 15 track days in F4 and prototypes. Former elite canoe-kayak athlete, seeking a trackside engineering assistant internship from June to August 2027.</span>
+        <span class="fr">Exploitation de F1 historiques aux Dix Mille Tours du Castellet 2026 avec AGS Formule 1 et 15 journées de roulage en F4 et en prototype. Ancien athlète de haut niveau en canoë-kayak, je cherche un stage d'assistant ingénieur piste de mi-mai à fin août 2027.</span>
+        <span class="en">Ran historic F1 cars at the 2026 Dix Mille Tours du Castellet with AGS Formula 1, plus 15 track days in F4 and prototypes. Former elite canoe-kayak athlete, seeking a trackside engineering assistant internship from mid-May to the end of August 2027.</span>
       </p>
       <span class="chip"><i></i><span class="fr">Disponible pour des week-ends de course · saison 2027</span><span class="en">Available for race weekends · 2027 season</span></span>
       <div class="ctas">
@@ -205,7 +205,7 @@ footer .inner{padding-block:18px;display:flex;justify-content:space-between;flex
         <a class="btn ghost" href="https://www.linkedin.com/in/adrien-very" rel="noopener">LinkedIn</a>
       </div>
     </div>
-    <div class="portrait"><img src="photo.jpg" alt="Portrait d'Adrien Very" width="580" height="580"></div>
+    <div class="portrait"><img src="photo.jpg" alt="Portrait d'Adrien Very en polo de l'équipe HyCE (ESTACA)" width="580" height="580"></div>
   </div>
 </header>
 
@@ -213,7 +213,7 @@ footer .inner{padding-block:18px;display:flex;justify-content:space-between;flex
   <div class="inner">
     <dl>
       <div><dt><span class="fr">École</span><span class="en">School</span></dt><dd>ESTACA · <span class="fr">promo 2029</span><span class="en">graduating 2029</span></dd></div>
-      <div><dt><span class="fr">Stage recherché</span><span class="en">Internship</span></dt><dd><span class="fr">Juin – août 2027</span><span class="en">June – August 2027</span></dd></div>
+      <div><dt><span class="fr">Stage recherché</span><span class="en">Internship</span></dt><dd><span class="fr">Mi-mai – fin août 2027</span><span class="en">Mid-May – end of August 2027</span></dd></div>
       <div><dt><span class="fr">Langues</span><span class="en">Languages</span></dt><dd>FR · EN B2 · ES A2 · IT A1</dd></div>
       <div><dt><span class="fr">Base</span><span class="en">Based in</span></dt><dd>Laval · <span class="fr">permis B · mobile Europe</span><span class="en">driving licence · willing to relocate</span></dd></div>
     </dl>
@@ -449,7 +449,7 @@ footer .inner{padding-block:18px;display:flex;justify-content:space-between;flex
     <div class="sec-head">
       <span class="eyebrow">06 · Contact</span>
       <h2><span class="fr">Parlons de votre saison 2027</span><span class="en">Let's talk about your 2027 season</span></h2>
-      <p><span class="fr">Stage de juin à août 2027, et disponible dès maintenant pour des week-ends de course.</span><span class="en">Internship June to August 2027, available now for race weekends.</span></p>
+      <p><span class="fr">Stage de mi-mai à fin août 2027, puis disponible ponctuellement en septembre pour des week-ends de course.</span><span class="en">Internship from mid-May to the end of August 2027, then available for selected race weekends in September.</span></p>
     </div>
     <div class="contact-grid">
       <div><span>E-mail</span><strong>adrien.very@estaca.eu</strong></div>
